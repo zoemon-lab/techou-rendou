@@ -1,0 +1,27 @@
+{
+  "name": "テチョウレンドウ｜月行事×時間割を手帳に",
+  "short_name": "テチョウレンドウ",
+  "description": "学校の月行事を表計算からコピーして貼ると、「5時間授業」「3・4校時 集会」「月曜日課」などの言葉を読みとって、学級と自分の時間割にあてはめます。いつもとちがう日だけの一覧、手帳のマスの大きさに合わせた印刷、手書き用の書き写しの文、自分の授",
+  "id": "/techou-rendou/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4338ca",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
